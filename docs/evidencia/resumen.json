@@ -1,0 +1,33 @@
+{
+  "entorno": "Windows, Python 3.14.6",
+  "pruebas_del_proyecto": {
+    "pasaron": 19,
+    "fallaron": 0
+  },
+  "cobertura_de_lineas_authapp": 99.53,
+  "lineas_ejecutadas": 211,
+  "lineas_totales": 212,
+  "umbral": 81,
+  "ruff": "correcto, análisis y formato",
+  "bandit": {
+    "hallazgos": 0,
+    "exclusiones_de_comando_fijo": 3
+  },
+  "pip_audit": {
+    "dependencias": 55,
+    "vulnerabilidades_conocidas": 0
+  },
+  "langgraph": {
+    "modo": "fixture",
+    "runner": "local",
+    "estado": "ready",
+    "pruebas_del_candidato": 15
+  },
+  "repositorio_publico": "https://github.com/jmendozag-tech/reto-modulo-3-langgraph",
+  "pendiente_en_ejecucion_local": [
+    "Docker",
+    "Anthropic remoto",
+    "Cursor y Copilot",
+    "GitHub Actions"
+  ]
+}

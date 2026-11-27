@@ -1,0 +1,10 @@
+{
+  "authapp/__init__.py": "b283286e264189758a8a681afbd646f385d7c4fcf28d5b448afa66b27a5faee7",
+  "authapp/api.py": "62578057c8f72a4f52d9a453445f2466846b97ad7d143a3e9d7b5f8cab0da6fc",
+  "authapp/security.py": "ebd865ffc8b02d9589b1acdf33178fb631e7819b5faef07ab7f06380fcf055e8",
+  "authapp/store.py": "0bc32a2dd97b69d7aa50177840ec57fe1a5e552cf959787c94e6f5c7b11064e3",
+  "authapp/policy.py": "89530db1fd37ef4c8c7c4fe77134802af14a443222ccfb8903edcf3fd9be7a1b",
+  "README.md": "f5b1fad677d716d51a0433cc83ef2b368528e3c9a293406ad480f424eaccae97",
+  "tests/auth/test_auth.py": "41b68d8c139b22a3bcfc40aaed3b8facc7c56be2ee638b9f10d5a144eefcfdc8",
+  "tests/auth/test_generated_plan.py": "7123de7af77ee4d116f3979ac9fb3ac655819aa8dd78e2b427e1bcd72569dc17"
+}

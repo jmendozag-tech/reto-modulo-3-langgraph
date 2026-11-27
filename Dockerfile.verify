@@ -1,0 +1,6 @@
+# Imagen de herramientas de prueba. Los candidatos se montan más tarde, en solo lectura.
+FROM python:3.14-slim
+WORKDIR /work
+COPY requirements.txt requirements-dev.txt /deps/
+RUN python -m pip install --no-cache-dir -r /deps/requirements-dev.txt
+USER 10001:10001

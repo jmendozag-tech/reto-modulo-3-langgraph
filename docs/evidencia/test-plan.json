@@ -1,0 +1,10 @@
+{
+  "cases": [
+    "login",
+    "revocation",
+    "invalid_input",
+    "expired_token",
+    "throttle",
+    "audit"
+  ]
+}

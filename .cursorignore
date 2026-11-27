@@ -1,0 +1,8 @@
+.env
+.env.*
+.venv/
+.tmp/
+salidas/
+*.sqlite*
+*.pem
+*.key

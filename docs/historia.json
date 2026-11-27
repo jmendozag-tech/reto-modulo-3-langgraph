@@ -1,0 +1,5 @@
+{
+  "id": "HU-01",
+  "feature": "secure_auth",
+  "description": "Como usuario registrado quiero iniciar y cerrar sesión, consultar mi perfil y proteger el acceso con validación, límites y revocación."
+}

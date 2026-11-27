@@ -1,0 +1,23 @@
+{
+  "run_id": "5ca50d5867d9439a93ccf03661bf20cb",
+  "story": "HU-01",
+  "mode": "fixture",
+  "runner": "local",
+  "status": "ready",
+  "tests_passed": true,
+  "reason": "tests_ok",
+  "review": {
+    "approved": true,
+    "reason": "Dictamen reproducible según la compuerta de pruebas"
+  },
+  "trace": [
+    "supervisor:input_accepted",
+    "analista:spec_validated",
+    "planificador:plan_validated",
+    "humano:approved",
+    "implementador:code_generated",
+    "tester:tests_ok",
+    "revisor:approved",
+    "supervisor:ready"
+  ]
+}

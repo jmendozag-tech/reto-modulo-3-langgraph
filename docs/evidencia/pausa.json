@@ -1,0 +1,18 @@
+{
+  "run_id": "5ca50d5867d9439a93ccf03661bf20cb",
+  "status": "awaiting_approval",
+  "reason": null,
+  "plan": {
+    "min_password": 14,
+    "token_ttl": 600,
+    "ip_limit": 8,
+    "account_limit": 5,
+    "window_seconds": 120,
+    "steps": [
+      "Validar solicitudes y persistir cuentas parametrizadas",
+      "Aplicar Argon2id, JWT revocable y límites de frecuencia",
+      "Ejecutar las pruebas independientes y documentar el resultado"
+    ]
+  },
+  "tests_passed": null
+}

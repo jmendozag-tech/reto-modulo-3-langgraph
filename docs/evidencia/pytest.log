@@ -1,0 +1,15 @@
+...............                                                          [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.6-final-0 _______________
+
+Name                  Stmts   Miss  Cover   Missing
+---------------------------------------------------
+authapp\__init__.py       0      0   100%
+authapp\api.py          130      1    99%   81
+authapp\policy.py         5      0   100%
+authapp\security.py      26      0   100%
+authapp\store.py         51      0   100%
+---------------------------------------------------
+TOTAL                   212      1    99%
+Required test coverage of 81% reached. Total coverage: 99.53%
+15 passed in 6.16s

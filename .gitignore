@@ -1,0 +1,13 @@
+.venv/
+.tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage*
+*.sqlite*
+.env
+.env.*
+!.env.example
+salidas/
+/M3_Informe_LangGraph_Auth.docx

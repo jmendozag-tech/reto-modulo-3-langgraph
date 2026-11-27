@@ -1,0 +1,8 @@
+{"at": "2026-11-27T06:42:12.070269+00:00", "node": "supervisor", "event": "input_accepted"}
+{"at": "2026-11-27T06:42:12.079988+00:00", "node": "analista", "event": "spec_validated"}
+{"at": "2026-11-27T06:42:12.086042+00:00", "node": "planificador", "event": "plan_validated"}
+{"at": "2026-11-27T06:42:16.063751+00:00", "node": "humano", "event": "approved"}
+{"at": "2026-11-27T06:42:16.083587+00:00", "node": "implementador", "event": "code_generated"}
+{"at": "2026-11-27T06:42:24.201649+00:00", "node": "tester", "event": "tests_ok"}
+{"at": "2026-11-27T06:42:24.205282+00:00", "node": "revisor", "event": "approved"}
+{"at": "2026-11-27T06:42:24.208076+00:00", "node": "supervisor", "event": "ready"}
